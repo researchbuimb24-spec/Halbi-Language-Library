@@ -1,0 +1,21 @@
+id,category,context,english,hindi,halbi_deva,halbi_latin,dialect,verified,source,notes
+phr_001,greeting,meeting,Hello!,नमस्ते!,जोहार!,johaar!,common,false,seed_lexicon,Respectful Bastar greeting
+phr_002,greeting,meeting,How are you?,आप कैसे हैं?,तुम्हे कइसन आसा?,tumhe kaisan aasaa?,bastar,false,seed_lexicon,
+phr_003,greeting,reply,I am fine.,मैं ठीक हूँ।,मी बने आसे।,mi bane aase.,bastar,false,seed_lexicon,
+phr_004,introduction,name,What is your name?,आपका नाम क्या है?,तुमर नांव काये आसे?,tumar naanv kaaye aase?,bastar,false,seed_lexicon,
+phr_005,introduction,name,My name is...,मेरा नाम ... है।,मोर नांव ... आसे।,mor naanv ... aase.,bastar,false,seed_lexicon,
+phr_006,question,direction,Where are you going?,तुम कहाँ जा रहे हो?,तुम्हे कुठ जसोत?,tumhe kuth jasot?,bastar,false,seed_lexicon,
+phr_007,movement,market,He went to the market.,वह बाज़ार गया।,हुन हाट गेलो।,hun haat gelo.,bastar,false,seed_lexicon,Masculine singular past
+phr_008,movement,market,She went to the market.,वह बाज़ार गई।,हुन हाट गेली।,hun haat geli.,bastar,false,seed_lexicon,Feminine singular past
+phr_009,movement,market,They went to the market.,वे बाज़ार गए।,हुनमन हाट गेला।,hunman haat gela.,bastar,false,seed_lexicon,Plural past
+phr_010,movement,market,He is going to the market.,वह बाज़ार जा रहा है।,हुन हाट जजसे।,hun haat jajase.,bastar,false,seed_lexicon,Progressive sg
+phr_011,movement,market,They are going to the market.,वे बाज़ार जा रहे हैं।,हुनमन हाट जसोत।,hunman haat jasot.,bastar,false,seed_lexicon,Progressive pl
+phr_012,daily,food,Please give me water.,कृपया मुझे पानी दीजिए।,मोर ख पानी दे।,mor kha paanee de.,bastar,false,seed_lexicon,
+phr_013,daily,food,Did you eat food?,क्या आपने खाना खाया?,तुम्हे जेवण खाला?,tumhe jevan khaalaa?,bastar,false,seed_lexicon,
+phr_014,daily,courtesy,Thank you.,धन्यवाद।,धन्यवाद।,dhanyavaad.,common,false,seed_lexicon,
+phr_015,daily,understanding,I do not understand.,मैं नहीं समझ रहा हूँ।,मी नाय समझसे।,mi naay samajhase.,bastar,false,seed_lexicon,
+phr_016,daily,home,I am going home.,मैं घर जा रहा हूँ।,मी घर जासे।,mi ghar jaase.,bastar,false,seed_lexicon,
+phr_017,daily,village,Where is the village?,गाँव कहाँ है?,गाँव कुठ आसे?,gaanv kuth aase?,bastar,false,seed_lexicon,
+phr_018,daily,help,Please help me.,कृपया मेरी मदद करें।,मोर मदद कर।,mor madad kar.,bastar,false,seed_lexicon,
+phr_019,daily,book,Two books.,दो किताबें।,दुई-ठन पुस्तक।,dui-than pustak.,bastar,false,seed_lexicon,Shows numeral classifier -ठन
+phr_020,daily,family,The children are playing.,बच्चे खेल रहे हैं।,पिलामन खेलसोत।,pilaaman khelasot.,bastar,false,seed_lexicon,Shows animate plural -मन

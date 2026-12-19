@@ -1,0 +1,17 @@
+{
+  "verified": false,
+  "dialect_default": "bastar",
+  "postpositions": [
+    {"english": "in / inside / at", "hindi": "में", "halbi_deva": "मा", "halbi_latin": "maa", "case": "locative", "dialect_variants": {"bastar": "मा", "kanker": "मा", "koraput": "ମଧ୍ୟେ/ମା"}},
+    {"english": "to / for", "hindi": "को", "halbi_deva": "ख", "halbi_latin": "kha", "case": "dative_accusative", "dialect_variants": {"bastar": "ख", "kanker": "ला", "koraput": "କୁ/ଖ"}},
+    {"english": "of (masculine/general)", "hindi": "का", "halbi_deva": "चो", "halbi_latin": "cho", "case": "genitive", "dialect_variants": {"bastar": "चो", "kanker": "के", "koraput": "ଚୋ/ର"}},
+    {"english": "of (feminine/plural)", "hindi": "की / के", "halbi_deva": "चे", "halbi_latin": "che", "case": "genitive", "dialect_variants": {"bastar": "चे", "kanker": "के", "koraput": "ଚେ/ର"}},
+    {"english": "from", "hindi": "से", "halbi_deva": "से", "halbi_latin": "se", "case": "ablative", "dialect_variants": {"bastar": "से", "kanker": "ले", "koraput": "ଠାରୁ/ସେ"}},
+    {"english": "with", "hindi": "के साथ", "halbi_deva": "संगे", "halbi_latin": "sange", "case": "comitative", "dialect_variants": {"bastar": "संगे", "kanker": "संग", "koraput": "ସଙ୍ଗେ"}},
+    {"english": "on / above", "hindi": "पर / ऊपर", "halbi_deva": "ऊपर", "halbi_latin": "oopar", "case": "superessive"},
+    {"english": "under / below", "hindi": "नीचे", "halbi_deva": "नीचे", "halbi_latin": "neeche", "case": "subessive"},
+    {"english": "near", "hindi": "पास", "halbi_deva": "पास", "halbi_latin": "paas", "case": "proximative"},
+    {"english": "after", "hindi": "बाद", "halbi_deva": "बाद", "halbi_latin": "baad", "case": "temporal"},
+    {"english": "before", "hindi": "पहले", "halbi_deva": "पहिल", "halbi_latin": "pahil", "case": "temporal"}
+  ]
+}

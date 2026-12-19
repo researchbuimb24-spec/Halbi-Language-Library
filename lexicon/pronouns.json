@@ -1,0 +1,31 @@
+{
+  "verified": false,
+  "dialect_default": "bastar",
+  "personal": [
+    {"person": "1sg", "english": "I", "hindi": "मैं", "halbi_deva": "मी", "halbi_latin": "mi", "dialect_variants": {"kanker": "मैं/मी", "koraput": "ମୁଇଁ/ମି"}},
+    {"person": "1pl", "english": "we", "hindi": "हम", "halbi_deva": "हमन", "halbi_latin": "haman", "dialect_variants": {"kanker": "हमन", "koraput": "ଆମେ/ହମନ"}},
+    {"person": "2sg", "english": "you", "hindi": "तू", "halbi_deva": "तु", "halbi_latin": "tu", "dialect_variants": {"kanker": "तैं", "koraput": "ତୁ"}},
+    {"person": "2pl", "english": "you (all/respectful)", "hindi": "आप / तुम", "halbi_deva": "तुम्हे", "halbi_latin": "tumhe", "dialect_variants": {"kanker": "तुमन", "koraput": "ତୁମେ"}},
+    {"person": "3sg_dist", "english": "he / she / that", "hindi": "वह", "halbi_deva": "हुन", "halbi_latin": "hun", "dialect_variants": {"kanker": "ओ", "koraput": "ହୁନ"}},
+    {"person": "3sg_prox", "english": "this / he / she (near)", "hindi": "यह", "halbi_deva": "एन", "halbi_latin": "en", "dialect_variants": {"kanker": "ए", "koraput": "ଏନ"}},
+    {"person": "3pl_dist", "english": "they / those", "hindi": "वे", "halbi_deva": "हुनमन", "halbi_latin": "hunman", "dialect_variants": {"kanker": "ओमन", "koraput": "ହୁନମନ"}},
+    {"person": "3pl_prox", "english": "these", "hindi": "ये", "halbi_deva": "एनमन", "halbi_latin": "enman", "dialect_variants": {"kanker": "एमन", "koraput": "ଏନମନ"}}
+  ],
+  "possessive": [
+    {"english": "my", "hindi": "मेरा", "halbi_deva": "मोर", "halbi_latin": "mor"},
+    {"english": "our", "hindi": "हमारा", "halbi_deva": "हमर", "halbi_latin": "hamar"},
+    {"english": "your (sg)", "hindi": "तेरा", "halbi_deva": "तोर", "halbi_latin": "tor"},
+    {"english": "your (pl)", "hindi": "तुम्हारा", "halbi_deva": "तुमर", "halbi_latin": "tumar"},
+    {"english": "his / her / its", "hindi": "उसका", "halbi_deva": "हुनचो", "halbi_latin": "huncho"},
+    {"english": "their", "hindi": "उनका", "halbi_deva": "हुनमनचो", "halbi_latin": "hunmancho"}
+  ],
+  "interrogative": [
+    {"english": "what", "hindi": "क्या", "halbi_deva": "काये", "halbi_latin": "kaaye"},
+    {"english": "who", "hindi": "कौन", "halbi_deva": "कोन", "halbi_latin": "kon"},
+    {"english": "where", "hindi": "कहाँ", "halbi_deva": "कुठ", "halbi_latin": "kuth"},
+    {"english": "when", "hindi": "कब", "halbi_deva": "कबे", "halbi_latin": "kabe"},
+    {"english": "why", "hindi": "क्यों", "halbi_deva": "काबर", "halbi_latin": "kaabar"},
+    {"english": "how", "hindi": "कैसे", "halbi_deva": "कइसन", "halbi_latin": "kaisan"},
+    {"english": "how much / how many", "hindi": "कितना", "halbi_deva": "कतेक", "halbi_latin": "katek"}
+  ]
+}

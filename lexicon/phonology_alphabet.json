@@ -1,0 +1,35 @@
+{
+  "language": "Halbi",
+  "iso639_3": "hlb",
+  "glottocode": "halb1244",
+  "primary_script": "devanagari",
+  "secondary_scripts": ["odia", "latin"],
+  "verified": false,
+  "notes": "Starter phonological inventory aligned with Devanagari and Odia orthography. Requires native-speaker verification across Bastar, Kanker, and Koraput dialects.",
+  "vowels": [
+    {"deva": "अ", "odia": "ଅ", "latin": "a", "ipa": "ə / ɔ", "example": "अब"},
+    {"deva": "आ", "odia": "ଆ", "latin": "aa", "ipa": "aː", "example": "आम"},
+    {"deva": "इ", "odia": "ଇ", "latin": "i", "ipa": "ɪ", "example": "इहा"},
+    {"deva": "ई", "odia": "ଈ", "latin": "ee", "ipa": "iː", "example": "ईश्वर"},
+    {"deva": "उ", "odia": "ଉ", "latin": "u", "ipa": "ʊ", "example": "उन"},
+    {"deva": "ऊ", "odia": "ଊ", "latin": "oo", "ipa": "uː", "example": "ऊपर"},
+    {"deva": "ए", "odia": "ଏ", "latin": "e", "ipa": "e", "example": "एक"},
+    {"deva": "ऐ", "odia": "ଐ", "latin": "ai", "ipa": "əi", "example": "ऐसन"},
+    {"deva": "ओ", "odia": "ଓ", "latin": "o", "ipa": "o", "example": "ओस"},
+    {"deva": "औ", "odia": "ଔ", "latin": "au", "ipa": "əu", "example": "और"}
+  ],
+  "consonants": [
+    {"group": "velar", "items": [["क","କ","k"], ["ख","ଖ","kh"], ["ग","ଗ","g"], ["घ","ଘ","gh"], ["ङ","ଙ","ng"]]},
+    {"group": "palatal", "items": [["च","ଚ","ch"], ["छ","ଛ","chh"], ["ज","ଜ","j"], ["झ","ଝ","jh"], ["ञ","ଞ","ny"]]},
+    {"group": "retroflex", "items": [["ट","ଟ","t"], ["ठ","ଠ","th"], ["ड","ଡ","d"], ["ढ","ଢ","dh"], ["ण","ଣ","n"]]},
+    {"group": "dental", "items": [["त","ତ","t"], ["थ","ଥ","th"], ["द","ଦ","d"], ["ध","ଧ","dh"], ["न","ନ","n"]]},
+    {"group": "labial", "items": [["प","ପ","p"], ["फ","ଫ","ph"], ["ब","ବ","b"], ["भ","ଭ","bh"], ["म","ମ","m"]]},
+    {"group": "approximants_liquids", "items": [["य","ଯ","y"], ["र","ର","r"], ["ल","ଲ","l"], ["ळ","ଳ","l"], ["व","ଵ","v"]]},
+    {"group": "sibilants_glottal", "items": [["श","ଶ","sh"], ["ष","ଷ","sh"], ["स","ସ","s"], ["ह","ହ","h"]]}
+  ],
+  "phonological_notes": [
+    "Nasalization is contrastive in several dialects (chandrabindu ँ / anusvara ं).",
+    "In Koraput (Odisha border) varieties, Odia-influenced rounding of short /a/ toward /ɔ/ occurs.",
+    "Standardized Devanagari spelling varies between writers (e.g., -मन vs -मॅन for plural suffix)."
+  ]
+}

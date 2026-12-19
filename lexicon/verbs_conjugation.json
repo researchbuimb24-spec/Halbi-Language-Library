@@ -1,0 +1,59 @@
+{
+  "verified": false,
+  "notes": "Starter conjugation tables based on Bastar Halbi descriptive sketches (requires native-speaker review). Inflections mark number (sg/pl) and 3sg past gender (m/f).",
+  "verbs": [
+    {
+      "lemma_en": "go",
+      "lemma_hi": "जाना",
+      "lemma_deva": "जानी / जा",
+      "root_deva": "जा",
+      "conjugation": {
+        "past": {"1sg": "गेलों", "1pl": "गेलो", "2sg": "गेलस", "2pl": "गेला", "3sg_m": "गेलो", "3sg_f": "गेली", "3pl": "गेला"},
+        "present_prog": {"1sg": "जासे", "1pl": "जसोत", "2sg": "जजस", "2pl": "जसोत", "3sg": "जजसे", "3pl": "जसोत"},
+        "future": {"1sg": "जाएन", "1pl": "जाऊ", "2sg": "जास", "2pl": "जावा", "3sg": "जाएल", "3pl": "जातील"}
+      }
+    },
+    {
+      "lemma_en": "come",
+      "lemma_hi": "आना",
+      "lemma_deva": "आनी / आ",
+      "root_deva": "आ",
+      "conjugation": {
+        "past": {"1sg": "आलों", "1pl": "आलो", "2sg": "आलस", "2pl": "आला", "3sg_m": "आलो", "3sg_f": "आली", "3pl": "आला"},
+        "present_prog": {"1sg": "आसे", "1pl": "आसोत", "2sg": "आस", "2pl": "आसोत", "3sg": "आजसे", "3pl": "आसोत"},
+        "future": {"1sg": "आएन", "1pl": "आऊ", "2sg": "आस", "2pl": "आवा", "3sg": "आएल", "3pl": "आतील"}
+      }
+    },
+    {
+      "lemma_en": "eat",
+      "lemma_hi": "खाना",
+      "lemma_deva": "खानी / खा",
+      "root_deva": "खा",
+      "conjugation": {
+        "past": {"1sg": "खालों", "1pl": "खालो", "2sg": "खालस", "2pl": "खाला", "3sg_m": "खालो", "3sg_f": "खाली", "3pl": "खाला"},
+        "present_prog": {"1sg": "खासे", "1pl": "खसोत", "2sg": "खास", "2pl": "खसोत", "3sg": "खाजसे", "3pl": "खसोत"},
+        "future": {"1sg": "खाएन", "1pl": "खाऊ", "2sg": "खास", "2pl": "खावा", "3sg": "खाएल", "3pl": "खातील"}
+      }
+    },
+    {
+      "lemma_en": "do / make",
+      "lemma_hi": "करना",
+      "lemma_deva": "करनी / कर",
+      "root_deva": "कर",
+      "conjugation": {
+        "past": {"1sg": "केलों", "1pl": "केलो", "2sg": "केलस", "2pl": "केला", "3sg_m": "केलो", "3sg_f": "केली", "3pl": "केला"},
+        "present_prog": {"1sg": "करसे", "1pl": "करसोत", "2sg": "करस", "2pl": "करसोत", "3sg": "करजसे", "3pl": "करसोत"},
+        "future": {"1sg": "करेन", "1pl": "करू", "2sg": "करस", "2pl": "करा", "3sg": "करेल", "3pl": "करतील"}
+      }
+    },
+    {
+      "lemma_en": "be / exist",
+      "lemma_hi": "होना",
+      "lemma_deva": "होनी / आस",
+      "root_deva": "आस",
+      "conjugation": {
+        "present": {"1sg": "आसे", "1pl": "आसोत", "2sg": "आस", "2pl": "आसा", "3sg": "आसे", "3pl": "आसत"}
+      }
+    }
+  ]
+}
